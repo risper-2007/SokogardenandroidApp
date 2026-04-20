@@ -4,11 +4,12 @@
 
     <solid
 
-        android:color="#974A32"/>
+        android:color="#625037"/>
 
     <corners
 
        android:topRightRadius="500dp"
+        android:bottomLeftRadius="500dp"
 
         android:radius="30dp"
 

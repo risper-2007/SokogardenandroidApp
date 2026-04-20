@@ -5,18 +5,96 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
+    android:background="#E2B16A"
     android:layout_height="match_parent"
     android:orientation="vertical"
     tools:context=".Signin">
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Signin"
-        android:textSize="38sp"
+        android:text="Signin💫 "
+        android:fontFamily="cursive"
+        android:textSize="47sp"
         android:background="@drawable/shape"
         android:padding="12dp"
         android:textAlignment="center"
         android:textStyle="bold|italic"
         android:textColor="#000"/>
+
+<!--    below is a cardview-->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="12dp"
+        android:layout_margin="10dp"
+        app:cardElevation="10dp"
+        android:padding="10dp">
+<!--        below is a linear layout that shall align content vertically-->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#A8625E"
+
+            android:orientation="vertical"
+            android:padding="10dp">
+<!--            below is the email edittext-->
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="📧Enter Email Address"
+                android:textColorHint="#000"
+                android:id="@+id/email"
+                android:textColor="#000"
+                android:layout_margin="8dp"
+                android:padding="12dp"
+                android:background="#F7E9E6E6"/>
+
+            <!--            below is the password edittext-->
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="🔑Enter Your Password "
+                android:textColorHint="#000"
+                android:id="@+id/password"
+                android:textColor="#000"
+                android:layout_margin="8dp"
+                android:layout_marginTop="10dp"
+                android:padding="12dp"
+                android:background="#F7E9E6E6"/>
+
+<!--            below is the sign-in button with its properties-->
+
+            <Button
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="👤SIGN IN"
+                android:textSize="25sp"
+                android:fontFamily="monospace"
+                android:padding="10dp"
+                android:layout_marginLeft="50dp"
+                android:layout_marginRight="50dp"
+                android:layout_marginTop="30dp"
+                android:textColor="#000"
+                android:backgroundTint="#F07750"
+                android:id="@+id/signinBtn" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Dont have an account? Sign Up"
+                android:textAlignment="center"
+                android:textSize="23sp"
+                android:layout_marginTop="25dp"
+                android:textColor="#0013e9"
+                android:id="@+id/signuptxt"/>
+
+
+
+
+        </LinearLayout>
+
+
+    </androidx.cardview.widget.CardView>
+
 
 </LinearLayout>
